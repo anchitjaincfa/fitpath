@@ -1,4 +1,1 @@
-import type { Metadata } from "next";
-import "./globals.css";
-export const metadata: Metadata={title:"FitPath — Know it fits before it ships",description:"Check every doorway, elevator, turn, and building rule before buying furniture."};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
+import type{Metadata}from"next";import"./globals.css";export const metadata:Metadata={title:"FitPath — Know what to verify before it ships",description:"An interactive furniture-clearance sample for openings, elevator measurements, and delivery-readiness checklists."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
